@@ -2,6 +2,8 @@
 
 A self-contained, client-side QR code generator. All processing happens in the browser; nothing is sent to any server.
 
+**Live demo:** [aurealis.ca/demos/qr-code](https://aurealis.ca/demos/qr-code)
+
 ## Features
 
 - Content types: URL, plain text, email (mailto), WiFi credentials, vCard 3.0
@@ -72,3 +74,7 @@ vite.config.ts          Vite + React + Tailwind v4
 - `buildWifiPayload` -- WPA/WEP/nopass, hidden flag, semicolon and backslash escaping
 - `buildVCardPayload` -- minimal card, all optional fields, absent field omission
 - `buildQrConfig` -- input mapping, size clamping [64, 1024], margin clamping [0, 10], foreground fallback
+
+---
+
+Built by [Gabriel Geronimo](https://github.com/sevenmoonlightsteps) - senior full-stack & applied-AI developer. More tools and live demos at [aurealis.ca](https://aurealis.ca).
